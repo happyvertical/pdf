@@ -68,7 +68,7 @@
     "@napi-rs/canvas": "0.1.100",
     "marked": "^18.0.6",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "6.1.200",
+    "pdfjs-dist": "6.2.108",
     "puppeteer-core": "^25.3.0",
     "unpdf": "^1.6.2"
   },
@@ -81,13 +81,13 @@
     "@commitlint/cli": "^21.2.1",
     "@commitlint/config-conventional": "^21.2.0",
     "@types/node": "24.13.3",
-    "@vitest/coverage-v8": "4.1.10",
+    "@vitest/coverage-v8": "4.1.12",
     "lefthook": "2.1.10",
     "tsx": "^4.23.1",
     "typedoc": "^0.28.20",
     "typescript": "6.0.3",
-    "vite": "8.1.4",
+    "vite": "8.1.7",
     "vite-plugin-dts": "5.0.3",
-    "vitest": "4.1.10"
+    "vitest": "4.1.12"
   }
 }
