@@ -1,5 +1,13 @@
 # @happyvertical/pdf
 
+## 0.67.3
+
+### Patch Changes
+
+- ### Dependencies
+
+  - update pdfjs-dist to 6.2.108 and relock flagged packages (#166)
+
 ## 0.67.2
 
 ### Patch Changes
