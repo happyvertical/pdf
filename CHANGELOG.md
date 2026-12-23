@@ -1,5 +1,13 @@
 # @happyvertical/pdf
 
+## 0.67.5
+
+### Patch Changes
+
+- ### Bug Fixes
+
+  - require puppeteer-core 25.19 for patched zod (#170) (deps)
+
 ## 0.67.4
 
 ### Patch Changes
