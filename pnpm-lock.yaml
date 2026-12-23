@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@happyvertical/ocr':
-        specifier: ^0.61.1
-        version: 0.61.1(@types/node@24.13.3)(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)
+        specifier: ^0.62.2
+        version: 0.62.2(@types/node@24.13.3)(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)
       '@happyvertical/utils':
-        specifier: ^0.80.1
-        version: 0.80.1
+        specifier: ^0.126.0
+        version: 0.126.0
       '@napi-rs/canvas':
         specifier: 0.1.100
         version: 0.1.100
@@ -79,8 +79,8 @@ importers:
 
 packages:
 
-  '@anthropic-ai/sdk@0.90.0':
-    resolution: {integrity: sha512-MzZtPabJF1b0FTDl6Z6H5ljphPwACLGP13lu8MTiB8jXaW/YXlpOp+Po2cVou3MPM5+f5toyLnul9whKCy7fBg==}
+  '@anthropic-ai/sdk@0.92.0':
+    resolution: {integrity: sha512-l653JFC83wCglH8H83t1xpgDurCyPyslYW1maPRdCsfuNuGbLvQjQ81sWd3Go3LWRm0jNspzAhuqAYV8r9joSw==}
     hasBin: true
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
@@ -635,16 +635,21 @@ packages:
   '@gutenye/ocr-models@1.4.2':
     resolution: {integrity: sha512-y7cLEpGFOeroavopfCd/ejyZB/UeF6xdn0mBFqVHNOI5wQTv2My+/nKxvxKTtG4DVMBzt9TpOfaX7aZGbuciUw==}
 
-  '@happyvertical/ai@0.80.1':
-    resolution: {integrity: sha512-g5pxMURaBAevdyyD+UzYNXOlNXav8uTq9+3mRWmhgc4gVjWkmhf9TPXw8ep8I9L4fNO9Va3wCcBn6DT675pj8w==}
+  '@happyvertical/ai@0.126.0':
+    resolution: {integrity: sha512-x5G/zPWBgAMWQ+KguEI73Yf9v0CerFWKLKVXlzGfC5ZCruJu7TSdxpYWkDZc/iJN7++qEqM/NaA+15hOP7XZtg==}
     hasBin: true
+    peerDependencies:
+      '@mlc-ai/web-llm': '>=0.2.80'
+    peerDependenciesMeta:
+      '@mlc-ai/web-llm':
+        optional: true
 
-  '@happyvertical/ocr@0.61.1':
-    resolution: {integrity: sha512-MO5j/m5lec3Sj6PEkIqBWfyNUu0rX8tF8t+TDV0EQVtVrZnrWNJE5Xz02civa+4ZN1W5UXlTsysd7nOfn5Kr+Q==}
+  '@happyvertical/ocr@0.62.2':
+    resolution: {integrity: sha512-6rUP0vCOEn9cAr7otgrRSR7ifnZj78c2Xwu8++DBt0QGEAnO2rMWZUa0pJEw4qQdcy1mf1yu6gRlMxgfIhrQlQ==}
     engines: {node: '>=24', pnpm: '>=11.13.0'}
 
-  '@happyvertical/utils@0.80.1':
-    resolution: {integrity: sha512-O7qBTHBH1DY5oxbIudovEyz6bQtTjo8sMf79b9RjxdCVkkIaW52eth8ew2OBRqXJ70S7IHRSh8hGjV2fPWl1FA==}
+  '@happyvertical/utils@0.126.0':
+    resolution: {integrity: sha512-NWE09AeY9QXtQ89yg/giTYAHOg0ARyRAJybXpkbDwmBB8ShlMhuQMFuv8K2d65qBx2iL2N8Lou3TDTZ+vrYngQ==}
     hasBin: true
 
   '@img/colour@1.1.0':
@@ -1601,6 +1606,9 @@ packages:
   '@types/node@24.13.3':
     resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
 
+  '@types/pluralize@0.0.33':
+    resolution: {integrity: sha512-JOqsl+ZoCpP4e8TDke9W79FDcSgPAR0l6pixx2JHkhnRjvShyYiAYw2LVsnA7K08Y6DeOnaU6ujmENO4os/cYg==}
+
   '@types/retry@0.12.0':
     resolution: {integrity: sha512-wWKOClTTiizcZhXnPY4wikVAwmdYHp8q6DmC+EJUzAMsycb7HB32Kh9RN4+0gExjmPmZSAQjgURXIGATPegAvA==}
 
@@ -1747,6 +1755,9 @@ packages:
 
   bmp-js@0.1.0:
     resolution: {integrity: sha512-vHdS19CnY3hwiNdkaqk93DvjVLfbEcI8mys4UjuWrlX1haDmroo8o4xCzh4wD6DGV6HxRCyauwhHRqMTfERtjw==}
+
+  bmp-ts@1.2.0:
+    resolution: {integrity: sha512-+4SpFsTOqmFCmfhyDRVp1p9B6TTKmMXalz3HQDI8KZnK5EK0C1HqxLyHcTL/AMivqy0jrd74JLQ1sTbsl4cwIA==}
 
   bowser@2.14.1:
     resolution: {integrity: sha512-tzPjzCxygAKWFOJP011oxFHs57HzIhOEracIgAePE4pqB3LikALKnSzUyU4MGs9/iCEUuHlAJTjTc5M+u7YEGg==}
@@ -3031,7 +3042,7 @@ packages:
 
 snapshots:
 
-  '@anthropic-ai/sdk@0.90.0(zod@3.25.76)':
+  '@anthropic-ai/sdk@0.92.0(zod@3.25.76)':
     dependencies:
       json-schema-to-ts: 3.1.1
     optionalDependencies:
@@ -3785,12 +3796,12 @@ snapshots:
 
   '@gutenye/ocr-models@1.4.2': {}
 
-  '@happyvertical/ai@0.80.1(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)':
+  '@happyvertical/ai@0.126.0(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)':
     dependencies:
-      '@anthropic-ai/sdk': 0.90.0(zod@3.25.76)
+      '@anthropic-ai/sdk': 0.92.0(zod@3.25.76)
       '@aws-sdk/client-bedrock-runtime': 3.1034.0
       '@google/genai': 1.50.1(supports-color@8.1.1)
-      '@happyvertical/utils': 0.80.1
+      '@happyvertical/utils': 0.126.0
       openai: 6.34.0(ws@8.23.4)(zod@3.25.76)
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -3800,17 +3811,19 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/ocr@0.61.1(@types/node@24.13.3)(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)':
+  '@happyvertical/ocr@0.62.2(@types/node@24.13.3)(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)':
     dependencies:
       '@gutenye/ocr-common': 1.4.8
       '@gutenye/ocr-models': 1.4.2
-      '@happyvertical/ai': 0.80.1(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)
-      '@happyvertical/utils': 0.80.1
+      '@happyvertical/ai': 0.126.0(supports-color@8.1.1)(ws@8.23.4)(zod@3.25.76)
+      '@happyvertical/utils': 0.126.0
+      bmp-ts: 1.2.0
       onnxruntime-common: 1.31.1
       onnxruntime-node: 1.31.1
       sharp: 0.35.6(@types/node@24.13.3)
       tesseract.js: 7.0.0
     transitivePeerDependencies:
+      - '@mlc-ai/web-llm'
       - '@modelcontextprotocol/sdk'
       - '@types/node'
       - bufferutil
@@ -3820,9 +3833,10 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/utils@0.80.1':
+  '@happyvertical/utils@0.126.0':
     dependencies:
       '@paralleldrive/cuid2': 3.3.0
+      '@types/pluralize': 0.0.33
       date-fns: 4.4.0
       pluralize: 8.0.0
       uuid: 13.0.2
@@ -4621,6 +4635,8 @@ snapshots:
     dependencies:
       undici-types: 7.18.2
 
+  '@types/pluralize@0.0.33': {}
+
   '@types/retry@0.12.0': {}
 
   '@types/unist@3.0.3': {}
@@ -4762,6 +4778,8 @@ snapshots:
   bignumber.js@9.3.1: {}
 
   bmp-js@0.1.0: {}
+
+  bmp-ts@1.2.0: {}
 
   bowser@2.14.1: {}
 
