@@ -1,5 +1,13 @@
 # @happyvertical/pdf
 
+## 0.67.4
+
+### Patch Changes
+
+- ### Bug Fixes
+
+  - update ocr to 0.62.2 and utils to 0.126 (#168) (deps)
+
 ## 0.67.3
 
 ### Patch Changes
